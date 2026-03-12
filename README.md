@@ -29,6 +29,7 @@ The output is saved as `output.avi` in the project directory.
 
 ### [🎥 download](https://github.com/lloydkwak/webcam_recoder/raw/main/output.avi)
 
-![output example](https://github.com/lloydkwak/webcam_recoder/blob/main/output.gif)
+![output example](https://github.com/lloydkwak/webcam_recoder/blob/main/output.gif?raw=true)
+
 
 ---
