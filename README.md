@@ -27,5 +27,8 @@ A simple and functional video recorder using OpenCV.
 
 The output is saved as `output.avi` in the project directory.
 
-<video src="https://github.com/lloydkwak/webcam_recoder/raw/main/output.avi" width="600" controls></video>
+### [🎥 download](https://github.com/lloydkwak/webcam_recoder/raw/main/output.avi)
+
+![output example](https://github.com/lloydkwak/webcam_recoder/blob/main/output.gif)
+
 ---
